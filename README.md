@@ -2,20 +2,20 @@ Python Windows Log Analyzer
 
 A Python-based Windows Event Log Analyzer that reads, converts, parses, and analyzes Windows Event Logs (.evtx) to identify potentially suspicious activities and security-related events.
 
- Project Overview
+📌 Project Overview
 
 The Python Windows Log Analyzer is designed to analyze Windows Event Logs and detect suspicious activities that may indicate potential security incidents.
 
 It processes Windows Event Log files, extracts relevant event information, identifies suspicious patterns, and generates reports to support security monitoring and investigation.
 
- Project Objectives
+🎯 Project Objectives
 Convert Windows Event Log (.evtx) files into CSV format.
 Parse and extract important information from Windows events.
 Detect suspicious activities using predefined detection rules.
 Identify potentially security-related events.
 Generate detection reports in CSV format.
 Support further investigation through detailed reports.
- Project Structure
+📂 Project Structure
 text
 python-windows-log-analyzer/
 │
@@ -37,12 +37,12 @@ python-windows-log-analyzer/
 │   ├── detection_report.csv
 │   └── investigation_reports/
 
- Technologies Used
+🛠️ Technologies Used
 Python – Main programming language.
 Windows Event Logs (EVTX) – Source of Windows security event data.
 CSV – Structured storage of extracted event information.
 Python Libraries – For event log processing, parsing, and report generation.
- Installation and Setup
+⚙️ Installation and Setup
 1. Clone the Repository
 bash
 git clone <your-repository-url>
@@ -74,7 +74,7 @@ Install the required Python packages:
 bash
 pip install -r requirements.txt
 
- How to Run the Project
+🚀 How to Run the Project
 
 After installing the dependencies, execute the main Python file:
 
@@ -84,7 +84,7 @@ python main.py
 
 The application will process the available Windows Event Log data and generate detection reports based on the implemented detection logic.
 
- Module Description
+📁 Module Description
 File	Description
 main.py	Main entry point that coordinates the analysis workflow.
 evtx_converter.py	Converts EVTX log files into CSV format.
@@ -92,7 +92,7 @@ parser.py	Extracts and processes relevant Windows event information.
 detection.py	Identifies potentially suspicious events using detection rules.
 report.py	Generates CSV detection reports and investigation reports.
 requirements.txt	Contains the required Python dependencies.
- Input Data
+📊 Input Data
 
 The project uses Windows Event Log data as input.
 
@@ -105,7 +105,7 @@ data/
 
 security_logs.evtx – Original Windows Security Event Log file.
 windows_events.csv – Converted event data used for analysis.
- Output Reports
+📄 Output Reports
 
 The generated reports are stored in the reports/ directory.
 
@@ -146,7 +146,7 @@ Report Generator
       v
 Detection Reports
 
- Security Use Cases
+🔐 Security Use Cases
 
 This project can be extended to support security monitoring and investigation use cases, such as:
 
@@ -158,7 +158,7 @@ Identifying potentially suspicious security-related events.
 
 Note: Detection capabilities depend on the event data available and the rules implemented in detection.py.
 
- Future Enhancements
+📌 Future Enhancements
 Add more Windows Event ID detection rules.
 Implement severity levels (Low, Medium, High, Critical).
 Add graphical dashboards for security analysis.
@@ -166,9 +166,16 @@ Support automated threat detection.
 Generate PDF and HTML investigation reports.
 Add MITRE ATT&CK technique mapping.
 Implement real-time Windows Event Log monitoring.
- Disclaimer
+⚠️ Disclaimer
 
 This project is developed for educational purposes, cybersecurity learning, and defensive security analysis.
 
 The detection results should be treated as potential indicators of suspicious activity and should be validated during security investigations.
 
+👨‍💻 Author
+
+Developed by: Your Name
+
+Project: Python Windows Log Analyzer
+
+Domain: Cybersecurity | Python | Windows Event Log Analysis
