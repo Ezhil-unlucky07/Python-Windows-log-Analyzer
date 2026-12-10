@@ -49,7 +49,7 @@ Python Libraries – For event log processing, parsing, and report generation.
 ⚙️ Installation and Setup
 1. Clone the Repository
 bash
-git clone <your-repository-url>
+git clone https://github.com/Ezhil-unlucky07/Python-Windows-log-Analyzer/
 
 
 Navigate to the project directory:
