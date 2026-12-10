@@ -1,0 +1,5 @@
+rule,username,computer,count,severity,description
+Repeated Failed Logins,alex,WIN11-01,5,Medium,5 failed login events were recorded
+New User Account Created,testuser,WIN11-01,1,Medium,A new user account creation event was recorded
+Group Membership Changed,alex,WIN11-01,1,High,A global security group membership change was recorded
+Account Lockout,alex,WIN11-01,1,Medium,An account lockout event was recorded

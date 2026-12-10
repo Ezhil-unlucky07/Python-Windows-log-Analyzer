@@ -1,0 +1,3 @@
+timestamp,event_id,severity,detection,username,computer,source_ip,target,evidence
+2026-12-09 07:42:52.018021+00:00,4624,Informational,Selected Successful Logon Activity,encounterezhil24680@gmail.com,PC01.soclab.local,127.0.0.1,encounterezhil24680@gmail.com,Cached Interactive logon; LogonType=11
+2026-12-09 07:42:52.018330+00:00,4624,Informational,Selected Successful Logon Activity,encounterezhil24680@gmail.com,PC01.soclab.local,127.0.0.1,encounterezhil24680@gmail.com,Cached Interactive logon; LogonType=11
