@@ -11,10 +11,15 @@ It processes Windows Event Log files, extracts relevant event information, ident
 🎯 Project Objectives
 
 Convert Windows Event Log (.evtx) files into CSV format.
+
 Parse and extract important information from Windows events.
+
 Detect suspicious activities using predefined detection rules.
+
 Identify potentially security-related events.
+
 Generate detection reports in CSV format.
+
 Support further investigation through detailed reports.
 
 📂 Project Structure
@@ -41,8 +46,11 @@ Support further investigation through detailed reports.
 
 🛠️ Technologies Used
 Python – Main programming language.
+
 Windows Event Logs (EVTX) – Source of Windows security event data.
+
 CSV – Structured storage of extracted event information.
+
 Python Libraries – For event log processing, parsing, and report generation.
 
 ⚙️ Installation and Setup
@@ -91,10 +99,15 @@ The application will process the available Windows Event Log data and generate d
 
 File	                  Description
 main.py	            Main entry point that coordinates the analysis workflow.
+
 evtx_converter.py	      Converts EVTX log files into CSV format.
+
 parser.py	            Extracts and processes relevant Windows event information.
+
 detection.py	      Identifies potentially suspicious events using detection rules.
+
 report.py	            Generates CSV detection reports and investigation reports.
+
 requirements.txt	      Contains the required Python dependencies.
 
 📊 Input Data
@@ -125,9 +138,13 @@ investigation_reports/ – Stores additional reports for security investigation.
 The application follows this general workflow:
 
 Input: Load Windows Event Log (.evtx) files.
+
 Conversion: Convert EVTX files into CSV format.
+
 Parsing: Extract relevant event fields and information.
+
 Detection: Apply predefined rules to identify suspicious activities.
+
 Reporting: Generate detection and investigation reports.
 
       EVTX Log File
