@@ -45,6 +45,7 @@ Support further investigation through detailed reports.
       │   └── investigation_reports/
 
 🛠️ Technologies Used
+
 Python – Main programming language.
 
 Windows Event Logs (EVTX) – Source of Windows security event data.
@@ -120,6 +121,7 @@ Input directory:
       └── windows_events.csv
 
 security_logs.evtx – Original Windows Security Event Log file.
+
 windows_events.csv – Converted event data used for analysis.
 
 📄 Output Reports
@@ -131,6 +133,7 @@ The generated reports are stored in the reports/ directory.
       └── investigation_reports/
 
 detection_report.csv – Contains events identified by the detection rules.
+
 investigation_reports/ – Stores additional reports for security investigation.
 
 🔍 Analysis Workflow
@@ -172,20 +175,31 @@ Reporting: Generate detection and investigation reports.
 This project can be extended to support security monitoring and investigation use cases, such as:
 
 Monitoring suspicious login activities.
+
 Identifying repeated failed login attempts.
+
 Detecting unusual account activity.
+
 Monitoring account creation and modification events.
+
 Identifying potentially suspicious security-related events.
 
 Note: Detection capabilities depend on the event data available and the rules implemented in detection.py.
 
 📌 Future Enhancements
+
 Add more Windows Event ID detection rules.
+
 Implement severity levels (Low, Medium, High, Critical).
+
 Add graphical dashboards for security analysis.
+
 Support automated threat detection.
+
 Generate PDF and HTML investigation reports.
+
 Add MITRE ATT&CK technique mapping.
+
 Implement real-time Windows Event Log monitoring.
 
 ⚠️ Disclaimer
