@@ -9,6 +9,7 @@ The Python Windows Log Analyzer is designed to analyze Windows Event Logs and de
 It processes Windows Event Log files, extracts relevant event information, identifies suspicious patterns, and generates reports to support security monitoring and investigation.
 
 🎯 Project Objectives
+
 Convert Windows Event Log (.evtx) files into CSV format.
 Parse and extract important information from Windows events.
 Detect suspicious activities using predefined detection rules.
@@ -87,35 +88,38 @@ After installing the dependencies, execute the main Python file:
 The application will process the available Windows Event Log data and generate detection reports based on the implemented detection logic.
 
 📁 Module Description
-File	Description
-main.py	Main entry point that coordinates the analysis workflow.
-evtx_converter.py	Converts EVTX log files into CSV format.
-parser.py	Extracts and processes relevant Windows event information.
-detection.py	Identifies potentially suspicious events using detection rules.
-report.py	Generates CSV detection reports and investigation reports.
-requirements.txt	Contains the required Python dependencies.
+
+File	                  Description
+main.py	            Main entry point that coordinates the analysis workflow.
+evtx_converter.py	      Converts EVTX log files into CSV format.
+parser.py	            Extracts and processes relevant Windows event information.
+detection.py	      Identifies potentially suspicious events using detection rules.
+report.py	            Generates CSV detection reports and investigation reports.
+requirements.txt	      Contains the required Python dependencies.
+
 📊 Input Data
 
 The project uses Windows Event Log data as input.
 
 Input directory:
-
-data/
-├── security_logs.evtx
-└── windows_events.csv
+      
+      ├── security_logs.evtx
+      └── windows_events.csv
 
 security_logs.evtx – Original Windows Security Event Log file.
 windows_events.csv – Converted event data used for analysis.
+
 📄 Output Reports
 
 The generated reports are stored in the reports/ directory.
-
-reports/
-├── detection_report.csv
-└── investigation_reports/
+      
+      reports/
+      ├── detection_report.csv
+      └── investigation_reports/
 
 detection_report.csv – Contains events identified by the detection rules.
 investigation_reports/ – Stores additional reports for security investigation.
+
 🔍 Analysis Workflow
 
 The application follows this general workflow:
@@ -126,25 +130,25 @@ Parsing: Extract relevant event fields and information.
 Detection: Apply predefined rules to identify suspicious activities.
 Reporting: Generate detection and investigation reports.
 
-EVTX Log File
-      |
-      v
-EVTX Converter
-      |
-      v
-CSV Event Data
-      |
-      v
-Event Parser
-      |
-      v
-Detection Engine
-      |
-      v
-Report Generator
-      |
-      v
-Detection Reports
+      EVTX Log File
+            |
+            v
+      EVTX Converter
+            |
+            v
+      CSV Event Data
+            |
+            v
+      Event Parser
+            |
+            v
+      Detection Engine
+            |
+            v
+      Report Generator
+            |
+            v
+      Detection Reports
 
 🔐 Security Use Cases
 
@@ -166,6 +170,7 @@ Support automated threat detection.
 Generate PDF and HTML investigation reports.
 Add MITRE ATT&CK technique mapping.
 Implement real-time Windows Event Log monitoring.
+
 ⚠️ Disclaimer
 
 This project is developed for educational purposes, cybersecurity learning, and defensive security analysis.
