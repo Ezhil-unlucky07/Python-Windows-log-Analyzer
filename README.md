@@ -124,6 +124,7 @@ security_logs.evtx – Original Windows Security Event Log file.
 
 windows_events.csv – Converted event data used for analysis.
 
+
 📄 Output Reports
 
 The generated reports are stored in the reports/ directory.
